@@ -1,6 +1,6 @@
 # Digital Exam & Results Management System
 
-**PROG211 – Object-Oriented Programming 1 | Individual Assignment**
+**PROG211 – Object-Oriented Programming 1 | Group Project**
 **Domain:** Education
 **Language:** Python 3 (no external libraries needed)
 
